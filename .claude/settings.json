@@ -1,3 +1,4 @@
 {
-  "autoMemoryEnabled": false
+  "autoMemoryEnabled": true,
+  "autoMemoryDirectory": "~/dev/studio/memory"
 }
